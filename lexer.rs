@@ -1,5 +1,5 @@
 #[derive(Debug)]
-enum Token {
+pub enum Token {
     number(i64),
     word(String),
     unknown(char),
